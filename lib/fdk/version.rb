@@ -17,5 +17,5 @@
 #
 
 module FDK
-  VERSION = "0.0.110"
+  VERSION = "0.0.112"
 end
